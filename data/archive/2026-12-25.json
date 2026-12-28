@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-25",
+  "updated_at": "2026-12-25T05:00:00Z",
+  "papers": [
+    {
+      "area": "Salud y medicina",
+      "area_en": "Health and medicine",
+      "title_en": "Patient-CT-based Monte Carlo generation and evaluation of paired dose and local Cherenkov data",
+      "title_es": "Ver la dosis de radioterapia por la luz que produce el tejido",
+      "title_original": "Patient-CT-based Monte Carlo generation and evaluation of paired dose and local Cherenkov data",
+      "authors": [
+        "Xianghuan He",
+        "Changyu Sun",
+        "Yao Hao",
+        "Robert P. Thomen"
+      ],
+      "published": "2026-12-23",
+      "que_han_descubierto": "En radioterapia, el tejido emite una luz muy débil llamada Cherenkov. Han comprobado en qué zonas esa luz sigue bien la dosis recibida y en cuáles no.",
+      "como_llegaron_ahi": "Simularon tratamientos reales sobre tomografías de pacientes, teniendo en cuenta que hueso, grasa y aire no se comportan igual.",
+      "para_que_sirve": "Puede ayudar a vigilar la dosis durante el tratamiento y a predecirla a partir de esa luz, sin fiarse de zonas donde la señal engaña.",
+      "que_han_descubierto_en": "We developed and evaluated a patient CT-based Monte Carlo (MC) method to determine where local Cherenkov photon creation follows absorbed dose in heterogeneous anatomy under clinical treatment plans.",
+      "como_llegaron_ahi_en": "Geant4 simulations combined CT-derived density and material composition with a water-like refractive index for all tissues and a refractive index of 1 for air.",
+      "para_que_sirve_en": "The local photon counts provide a source term for optical transport modeling and a basis for predicting dose from local Cherenkov data.",
+      "source_name": "arXiv",
+      "source_url": "http://arxiv.org/abs/2612.40047v1"
+    },
+    {
+      "area": "Señales y sonido",
+      "area_en": "Signals and sound",
+      "title_en": "Optimizing Multiple BD-RISs Under Electromagnetic Interference and Inter-RIS Reflections: A Deep Unfolding Approach",
+      "title_es": "Superficies inteligentes que mejoran la señal gastando menos",
+      "title_original": "Optimizing Multiple BD-RISs Under Electromagnetic Interference and Inter-RIS Reflections: A Deep Unfolding Approach",
+      "authors": [
+        "Ishan Rangajith Koralege",
+        "Nhan Nguyen",
+        "Prathapasinghe Dharmawansa",
+        "Nurul Huda Mahmood"
+      ],
+      "published": "2026-12-24",
+      "que_han_descubierto": "Las superficies inteligentes pueden redirigir ondas de radio para mejorar la cobertura. Conectar más elementos da más control, pero el circuito que los controla también gasta energía.",
+      "como_llegaron_ahi": "Proponen apagar las conexiones débiles que apenas aportan y usar la energía ahorrada en transmitir.",
+      "para_que_sirve": "Recuperan casi toda la velocidad perdida por ese gasto, sobre todo en superficies grandes con poca potencia de transmisión.",
+      "que_han_descubierto_en": "Beyond-diagonal reconfigurable intelligent surfaces (BD-RISs) interconnect their elements through a tunable impedance network, which gives them more degrees of freedom than diagonal RISs.",
+      "como_llegaron_ahi_en": "Moreover, since the controlling circuits of the inter-element connections draw power from the same budget as the transmission, we propose a two-step heuristic to prune the weak connections from the impedance network in BD-RIS under the…",
+      "para_que_sirve_en": "Moreover, pruning weak connections and reallocating the freed power recovers most of the rate loss caused by the circuit power consumption, particularly for large surfaces at low transmit power.",
+      "source_name": "arXiv",
+      "source_url": "http://arxiv.org/abs/2612.41382v1"
+    },
+    {
+      "area": "Inteligencia artificial",
+      "area_en": "Artificial intelligence",
+      "title_en": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+      "title_es": "Un equipo de agentes de IA que investiga hasta cerrar el problema",
+      "title_original": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+      "authors": [
+        "Guanlin Mo",
+        "Kangke Cheng",
+        "Hu Ding"
+      ],
+      "published": "2026-12-24",
+      "que_han_descubierto": "Los problemas difíciles de investigación se resuelven poco a poco, acumulando resultados parciales durante años hasta cerrar la pregunta.",
+      "como_llegaron_ahi": "Presentan Ramulus, un sistema de varios agentes de IA que mantiene una línea de investigación a largo plazo, de la primera idea al cierre.",
+      "para_que_sirve": "Ramulus resolvió un problema de geometría que llevaba abierto casi cuarenta años.",
+      "que_han_descubierto_en": "Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and the line of research ends only when the question is closed.",
+      "como_llegaron_ahi_en": "Here we present Ramulus, a multi-agent system for sustained research.",
+      "para_que_sirve_en": "Ramulus determined the worst-case stretch factor of planar Delaunay triangulations, a problem that had been open for nearly four decades.",
+      "source_name": "arXiv",
+      "source_url": "http://arxiv.org/abs/2612.41435v1"
+    }
+  ]
+}

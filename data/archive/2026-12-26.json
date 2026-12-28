@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-26",
+  "updated_at": "2026-12-26T05:00:00Z",
+  "papers": [
+    {
+      "area": "Robótica",
+      "area_en": "Robotics",
+      "title_en": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "title_es": "Robots que imaginan el futuro ganan en la mayoría de tareas",
+      "title_original": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "authors": [
+        "Ying Wu",
+        "Boxuan Dong",
+        "Heshuai Li",
+        "Xuanchen Liu"
+      ],
+      "published": "2026-12-24",
+      "que_han_descubierto": "Comparar robots que actúan mirando y leyendo con robots que además imaginan lo que pasará solía mezclar diferencias de modelo y de datos.",
+      "como_llegaron_ahi": "Hicieron una comparación controlada, con modelos de tamaño parecido y las mismas condiciones.",
+      "para_que_sirve": "El modelo que imagina el futuro ganó en la mayoría de tareas, y mirar también el vídeo futuro le dio puntos extra.",
+      "que_han_descubierto_en": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data.",
+      "como_llegaron_ahi_en": "We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B with its frozen 5.7B UMT5-XXL text encoder.",
+      "para_que_sirve_en": "Letting W-WAM's action expert also attend to future video tokens during both training and inference adds a further 0.50-4.67 points over standard W-WAM.",
+      "source_name": "arXiv",
+      "source_url": "http://arxiv.org/abs/2612.41454v1"
+    },
+    {
+      "area": "Espacio y planetas",
+      "area_en": "Space and planets",
+      "title_en": "A reliability score for Gaia DR4 asteroid rotation periods: period doubling and scanning-law aliases",
+      "title_es": "Una nota de fiabilidad para el giro de 55.500 asteroides",
+      "title_original": "A reliability score for Gaia DR4 asteroid rotation periods: period doubling and scanning-law aliases",
+      "authors": [
+        "Sehaj Hitesh Chawla"
+      ],
+      "published": "2026-12-24",
+      "que_han_descubierto": "Gaia dará el periodo de giro de unos 55.500 asteroides, pero sin decir qué probabilidad hay de que cada periodo sea correcto.",
+      "como_llegaron_ahi": "Crearon una puntuación de fiabilidad y detectaron engaños: el propio giro de Gaia falsea el 11 % de los asteroides que giran en 2,4 a 4 horas.",
+      "para_que_sirve": "Permite saber de qué giros fiarse y cuáles hay que revisar antes de usarlos.",
+      "que_han_descubierto_en": "Gaia Data Release 4 (DR4) gives rotation periods for about 55,500 asteroids from sparse photometry fitted with a triaxial ellipsoid, but no probability that a period is correct.",
+      "como_llegaron_ahi_en": "Aliases of the 6 h spin period of Gaia affect 11% of the asteroids with periods of 2.4-4 h.",
+      "para_que_sirve_en": "For the other 39,920 DR4 periods it predicts a success rate of about 50%, an estimate that may be biased in either direction.",
+      "source_name": "arXiv",
+      "source_url": "http://arxiv.org/abs/2612.40184v1"
+    },
+    {
+      "area": "Materiales",
+      "area_en": "Materials",
+      "title_en": "Spectra-Expert: A Literature-Derived Structured FTIR Knowledge Base for Materials Science Built with Large Language Models",
+      "title_es": "Una base de datos para leer la huella infrarroja de los materiales",
+      "title_original": "Spectra-Expert: A Literature-Derived Structured FTIR Knowledge Base for Materials Science Built with Large Language Models",
+      "authors": [
+        "Luiz Eduardo F. C. Lopes",
+        "Giovanni Micaroni",
+        "Pedro Henrique Machado Zanineli",
+        "Marcelo Archanjo"
+      ],
+      "published": "2026-12-24",
+      "que_han_descubierto": "La espectroscopía infrarroja identifica materiales por cómo absorben la luz, pero interpretar esas bandas exige buscar en mucha literatura dispersa.",
+      "como_llegaron_ahi": "Con modelos de lenguaje convirtieron ese conocimiento publicado en una base ordenada y trazable, llamada Spectra-Expert.",
+      "para_que_sirve": "No da respuestas definitivas, pero sirve de base para interpretar espectros con pruebas y criticar lo que se sabe.",
+      "que_han_descubierto_en": "Fourier-transform infrared (FTIR) spectroscopy is widely used for materials characterization, yet interpreting absorption bands often requires consulting dispersed scientific literature.",
+      "como_llegaron_ahi_en": "Here, we introduce Spectra-Expert, a large-language-model-based framework that transforms literature-reported FTIR knowledge into structured, traceable information.",
+      "para_que_sirve_en": "Rather than providing definitive peak identifications, Spectra-Expert provides a scalable foundation for evidence-based spectral interpretation and the critical assessment of spectroscopic knowledge in materials science.",
+      "source_name": "arXiv",
+      "source_url": "http://arxiv.org/abs/2612.41290v1"
+    }
+  ]
+}

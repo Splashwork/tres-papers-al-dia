@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>Ciencia en tres</title><link>https://cienciaentres.github.io/tres-papers-al-dia/</link><description>Tres papers al día en español llano</description>
-<item><title>Mirar solo la edad al contar contactos sesga lo que predicen los modelos de epidemias</title><link></link><description></description><guid></guid></item>
-<item><title>Un modelo nuevo para entender cómo se evapora una gota apoyada y por qué su superficie puede estar a otra temperatura</title><link></link><description></description><guid></guid></item>
-<item><title>De las primeras señales al lenguaje en un modelo de mente con emociones y motivaciones</title><link></link><description></description><guid></guid></item>
+<item><title>Detectar proteínas creadas por IA solo con su secuencia</title><link>http://arxiv.org/abs/2612.38435v1</link><description>La IA ya diseña proteínas nuevas y eso está revolucionando la biología, pero también hace falta saber si una proteína es natural o artificial.</description><guid>http://arxiv.org/abs/2612.38435v1</guid></item>
+<item><title>Predecir la ruta de un ciclón con una ecuación pequeña</title><link>http://arxiv.org/abs/2612.40624v1</link><description>Los ciclones del norte del océano Índico tocan costas muy pobladas, así que acertar su ruta importa mucho.</description><guid>http://arxiv.org/abs/2612.40624v1</guid></item>
+<item><title>El telescopio borroso engaña al medir el gas de las galaxias</title><link>http://arxiv.org/abs/2612.41341v1</link><description>La línea de 21 cm del hidrógeno revela cómo es el gas entre las estrellas, en nuestra galaxia y en otras.</description><guid>http://arxiv.org/abs/2612.41341v1</guid></item>
 </channel></rss>

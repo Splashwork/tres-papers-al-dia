@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-27",
+  "updated_at": "2026-12-27T05:00:00Z",
+  "papers": [
+    {
+      "area": "Física de cada día",
+      "area_en": "Everyday physics",
+      "title_en": "Flame-Wall Interaction of Lean Hydrogen Flames in Laminar Boundary Layers at Elevated Pressures",
+      "title_es": "Cuando una llama de hidrógeno toca la pared a alta presión",
+      "title_original": "Flame-Wall Interaction of Lean Hydrogen Flames in Laminar Boundary Layers at Elevated Pressures",
+      "authors": [
+        "Umair Ahmed",
+        "Robert Stewart Cant"
+      ],
+      "published": "2026-12-24",
+      "que_han_descubierto": "Estudian qué pasa cuando una llama pobre de hidrógeno y aire toca una pared, en capas de aire tranquilas y a presiones altas.",
+      "como_llegaron_ahi": "Simularon la llama con mucho detalle, variando presión y temperatura para separar el efecto de la pared del de las inestabilidades.",
+      "para_que_sirve": "A 40 bares, el calor que llega a la pared puede superar cinco veces lo previsto: importa para motores y quemadores de hidrógeno.",
+      "que_han_descubierto_en": "The flame-wall interaction (FWI) of thermodiffusively unstable lean hydrogen-air flames in laminar boundary layers is investigated using pointwise adaptive mesh refinement (AMR) based direct numerical simulations at an equivalence ratio of…",
+      "como_llegaron_ahi_en": "To establish the dependence of quenching characteristics on pressure and reactant temperature in the absence of intrinsic flame instabilities and boundary-layer flow.",
+      "para_que_sirve_en": "At 40 bar and 700 K, local wall heat fluxes exceed five times the corresponding 1D HOQ maximum, while wall shear stress magnitudes approach 20 times the non-reacting reference value.",
+      "source_name": "arXiv",
+      "source_url": "http://arxiv.org/abs/2612.41369v1"
+    },
+    {
+      "area": "Cerebro y vida",
+      "area_en": "Brain and life",
+      "title_en": "Bringing Back State to State-Space Models",
+      "title_es": "Devolver la memoria a un tipo de modelo de IA rápido",
+      "title_original": "Bringing Back State to State-Space Models",
+      "authors": [
+        "Po-Han Chiang"
+      ],
+      "published": "2026-12-24",
+      "que_han_descubierto": "Ciertos modelos de IA rápidos parecían incapaces de seguir el estado de un problema paso a paso, como llevar la cuenta en un juego.",
+      "como_llegaron_ahi": "Con un cambio llamado PHC, en siete de ocho arquitecturas aprendieron un problema de grupos y lo resolvieron con secuencias hasta 32 veces más largas.",
+      "para_que_sirve": "Recuperan esa memoria sin perder la velocidad de entrenamiento en paralelo.",
+      "que_han_descubierto_en": "The state of linear diagonal state-space models (SSMs) is called an illusion because, with parallel training and a fixed depth, they cannot track the state of a non-solvable group.",
+      "como_llegaron_ahi_en": "In seven of eight architectures, PHC models with one layer learn the word problem of A5 and extrapolate to 2-32 times the training length, which multilayer base models and transformers do not.",
+      "para_que_sirve_en": "Overall, the PHC framework brings state back to diagonal SSMs while keeping the parallel scan.",
+      "source_name": "arXiv",
+      "source_url": "http://arxiv.org/abs/2612.41031v1"
+    },
+    {
+      "area": "Naturaleza y evolución",
+      "area_en": "Nature and evolution",
+      "title_en": "Persistence of Lotka-Volterra Food Chains",
+      "title_es": "Cuándo sobrevive una cadena alimentaria entera",
+      "title_original": "Persistence of Lotka-Volterra Food Chains",
+      "authors": [
+        "Sepideh Vafaie",
+        "Deepak Bal",
+        "Michael A. S. Thorne",
+        "Eric Forgoston"
+      ],
+      "published": "2026-12-23",
+      "que_han_descubierto": "Los estudios clásicos de cadenas alimentarias solían ignorar que cada especie se regula a sí misma, o solo lo aplicaban a la primera. Eso no es realista.",
+      "como_llegaron_ahi": "Crearon un modelo simplificado que usa tasas medias de muerte, autorregulación e interacción entre especies.",
+      "para_que_sirve": "Da una forma nueva de analizar qué cadenas alimentarias persisten y cuáles se rompen.",
+      "que_han_descubierto_en": "In classical analytical studies of persistence of Lotka-Volterra food chains, self-regulation often was either ignored entirely, or applied only to the basal species. This enabled a more tractable analysis but is ecologically unrealistic.",
+      "como_llegaron_ahi_en": "To overcome this difficulty, we develop a parameter-averaged (simplified) model in which individual death, self-regulation, and interaction rates are replaced by their averages.",
+      "para_que_sirve_en": "The results provide a novel approach for analyzing food chains.",
+      "source_name": "arXiv",
+      "source_url": "http://arxiv.org/abs/2612.39939v1"
+    }
+  ]
+}

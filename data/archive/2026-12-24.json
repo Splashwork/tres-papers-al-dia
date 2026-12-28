@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-24",
+  "updated_at": "2026-12-24T07:28:38Z",
+  "papers": [
+    {
+      "area": "Galaxias",
+      "area_en": "Galaxies",
+      "title_en": "The catalogue of clusters, associations, and tidal streams. I. An initial catalogue of clusters in Gaia DR4",
+      "title_es": "Un catálogo nuevo de cúmulos de estrellas con los datos de Gaia",
+      "title_original": "The catalogue of clusters, associations, and tidal streams. I. An initial catalogue of clusters in Gaia DR4",
+      "authors": [
+        "Emily L. Hunt",
+        "Alena Rottensteiner",
+        "Cameren Swiggum",
+        "Anna Beer"
+      ],
+      "published": "2026-12-23",
+      "que_han_descubierto": "Los cúmulos y las corrientes de estrellas son una pieza clave para entender cómo se forman las estrellas y cómo es nuestra galaxia.",
+      "como_llegaron_ahi": "Han construido un catálogo de 12.495 cúmulos y corrientes de estrellas a partir de los datos de Gaia DR4, el mapa de estrellas de la misión Gaia.",
+      "para_que_sirve": "Sirve como mapa de referencia: recuperan 167 cúmulos globulares de la Vía Láctea y encuentran 3.705 posibles cúmulos abiertos nuevos, 1.060 de ellos de alta calidad, para estudiarlos después.",
+      "que_han_descubierto_en": "Star clusters, stellar streams, and associations are a cornerstone of stellar and galactic astrophysics.",
+      "como_llegaron_ahi_en": "In this work, we present a catalogue of 12495 star clusters and streams created from Gaia DR4.",
+      "para_que_sirve_en": "At greater distances, we recover 167 Milky Way globular clusters with membership lists down to G=20, and discover 3705 candidate new open clusters, 1060 of which are in our recommended high-quality sample.",
+      "source_name": "arXiv",
+      "source_url": "http://arxiv.org/abs/2612.39517v1"
+    },
+    {
+      "area": "Moléculas de la vida",
+      "area_en": "Molecules of life",
+      "title_en": "Local sheaf spectral analysis of protein-ligand binding energies",
+      "title_es": "Una forma nueva de medir cómo se pegan las moléculas a las proteínas",
+      "title_original": "Local sheaf spectral analysis of protein-ligand binding energies",
+      "authors": [
+        "Jian Liu",
+        "Xiugui Liu",
+        "Hongsong Feng"
+      ],
+      "published": "2026-12-23",
+      "que_han_descubierto": "Lo fuerte que se pega una molécula a una proteína depende de cómo están colocados los átomos donde se tocan, y dos colocaciones distintas pueden parecer iguales si solo se mira la distancia.",
+      "como_llegaron_ahi": "Han creado una herramienta matemática que describe la forma de cada átomo y su entorno a varias escalas, no solo qué átomos están cerca.",
+      "para_que_sirve": "Combinada con otro modelo, mejora la predicción de cuánto se pegará una molécula a una proteína en casi todas las pruebas, algo útil para buscar fármacos que encajen bien en su diana.",
+      "que_han_descubierto_en": "Protein--ligand binding affinity depends on the spatial arrangement of atoms at the binding interface. At a fixed distance threshold, distinct arrangements can yield the same contact graph.",
+      "como_llegaron_ahi_en": "We develop the persistent local sheaf Laplacian (PLSL) to capture the geometry and topology of atom-centered neighborhoods across scales.",
+      "para_que_sirve_en": "Averaging LSS predictions with those of a sequence-based model improves correlation and reduces root-mean-square error on all three PDBbind benchmarks and LBA60 but worsens both metrics on LBA30.",
+      "source_name": "arXiv",
+      "source_url": "http://arxiv.org/abs/2612.39648v1"
+    },
+    {
+      "area": "Clima y atmósfera",
+      "area_en": "Climate and atmosphere",
+      "title_en": "Testing Circulation-Based Emergent Constraints on Projections of Northern Hemisphere Tropical Cyclone Activity",
+      "title_es": "¿Habrá menos ciclones tropicales? Ponen a prueba una forma de afinar la previsión",
+      "title_original": "Testing Circulation-Based Emergent Constraints on Projections of Northern Hemisphere Tropical Cyclone Activity",
+      "authors": [
+        "Megha Rao",
+        "Gan Zhang",
+        "Kevin A. Reed",
+        "Isla R. Simpson"
+      ],
+      "published": "2026-12-23",
+      "que_han_descubierto": "Los cambios previstos en los ciclones tropicales se suelen explicar por cómo cambia la circulación general de la atmósfera: la expansión de los trópicos, la zona de lluvias del ecuador y el viento en altura.",
+      "como_llegaron_ahi": "Al cruzar esa relación con datos reales de la atmósfera y con modelos, la previsión se afina: en el hemisferio norte habría un 6 % menos de ciclones, entre un 11 % y un 2 % menos.",
+      "para_que_sirve": "Sirve para no fiarse sin más de ese atajo: parte de lo que parecía una regla sólida puede venir de diferencias entre modelos, así que las previsiones de ciclones hay que tomarlas con más cuidado.",
+      "que_han_descubierto_en": "Links between tropical cyclone (TC) activity and the large-scale circulation, involving tropical expansion, the intertropical convergence zone (ITCZ), and vertical wind shear, are widely used to explain projected TC changes.",
+      "como_llegaron_ahi_en": "Combined with atmospheric reanalyses and model-based internal variability estimates, this relationship narrows the projected frequency change to -6% (-11% to -2%.",
+      "para_que_sirve_en": "Emergent constraints on TC projections may therefore arise from differences in model mean states rather than from the mechanisms of the mean TC response.",
+      "source_name": "arXiv",
+      "source_url": "http://arxiv.org/abs/2612.39490v1"
+    }
+  ]
+}

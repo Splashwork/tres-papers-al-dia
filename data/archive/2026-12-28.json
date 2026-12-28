@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-28",
+  "updated_at": "2026-12-28T05:00:00Z",
+  "papers": [
+    {
+      "area": "Moléculas de la vida",
+      "area_en": "Molecules of life",
+      "title_en": "Post-hoc detection of AI-generated proteins from sequence alone",
+      "title_es": "Detectar proteínas creadas por IA solo con su secuencia",
+      "title_original": "Post-hoc detection of AI-generated proteins from sequence alone",
+      "authors": [
+        "Jonathan R. Ouyang"
+      ],
+      "published": "2026-12-23",
+      "que_han_descubierto": "La IA ya diseña proteínas nuevas y eso está revolucionando la biología, pero también hace falta saber si una proteína es natural o artificial.",
+      "como_llegaron_ahi": "Presentan ALIBI, un modelo que detecta proteínas generadas por IA mirando solo su secuencia, sin marcas del creador.",
+      "para_que_sirve": "Sirve como control de origen aunque quien la diseñó no coopere, algo que las marcas de agua no consiguen.",
+      "que_han_descubierto_en": "Artificial intelligence tools for de novo protein design are revolutionizing biology.",
+      "como_llegaron_ahi_en": "Therefore, we present ALIBI, a post-hoc screening ensemble model which detects AI-generated proteins from sequence alone.",
+      "para_que_sirve_en": "Statistical watermarking, the main approach to provenance, requires cooperation during development of the generator model and is ineffective against the widespread open source ecosystem of design tools.",
+      "source_name": "arXiv",
+      "source_url": "http://arxiv.org/abs/2612.38435v1"
+    },
+    {
+      "area": "Clima y atmósfera",
+      "area_en": "Climate and atmosphere",
+      "title_en": "Identifying Tropical Cyclone Track Equations for the North Indian Ocean from Meteosat-7 Imagery and SINDy",
+      "title_es": "Predecir la ruta de un ciclón con una ecuación pequeña",
+      "title_original": "Identifying Tropical Cyclone Track Equations for the North Indian Ocean from Meteosat-7 Imagery and SINDy",
+      "authors": [
+        "Naimish Mani B",
+        "Kappagantula Ram Narayan"
+      ],
+      "published": "2026-12-24",
+      "que_han_descubierto": "Los ciclones del norte del océano Índico tocan costas muy pobladas, así que acertar su ruta importa mucho.",
+      "como_llegaron_ahi": "Probaron si una ecuación pequeña predice la ruta 24 horas antes usando solo imágenes de satélite y el historial del ciclón.",
+      "para_que_sirve": "También avisan de un engaño: centrar los datos en la posición futura baja el error hasta 21 km, pero eso es mirar el futuro.",
+      "que_han_descubierto_en": "Tropical cyclones in the North Indian Ocean (NIO) often make landfall on densely populated coasts, and so predicting their tracks accurately is of great importance.",
+      "como_llegaron_ahi_en": "In this work, we study if a small equation can predict the track of a cyclone 24 h ahead, using only geostationary satellite imagery and best-track history.",
+      "para_que_sirve_en": "We also find that centring the rings on the future best-track position lowers the error of the 3 h models by up to 21 km, which is a look-ahead bias.",
+      "source_name": "arXiv",
+      "source_url": "http://arxiv.org/abs/2612.40624v1"
+    },
+    {
+      "area": "Galaxias",
+      "area_en": "Galaxies",
+      "title_en": "Spatial Resolution and Beam Dilution Effects on the Hi Linewidth-Size Relation",
+      "title_es": "El telescopio borroso engaña al medir el gas de las galaxias",
+      "title_original": "Spatial Resolution and Beam Dilution Effects on the Hi Linewidth-Size Relation",
+      "authors": [
+        "Atanu Koley"
+      ],
+      "published": "2026-12-24",
+      "que_han_descubierto": "La línea de 21 cm del hidrógeno revela cómo es el gas entre las estrellas, en nuestra galaxia y en otras.",
+      "como_llegaron_ahi": "Si el telescopio ve borroso, mezcla gas de zonas distintas y las medidas de cada nube salen sesgadas.",
+      "para_que_sirve": "Telescopios futuros como SKA verán más fino y darán medidas más fiables del gas y su turbulencia.",
+      "que_han_descubierto_en": "The neutral hydrogen (H I) 21-cm line is a powerful tracer of the physical properties of the neutral interstellar medium (ISM) in both the Milky Way and external galaxies.",
+      "como_llegaron_ahi_en": "However, differences in angular resolution between emission and absorption observations can introduce beam-dilution effects, potentially biasing the derived properties of individual gas components.",
+      "para_que_sirve_en": "Future observations with the Square Kilometre Array (SKA) or next-generation Very Large Array (ngVLA) may help overcome this limitation and provide more reliable measurements of the physical properties and turbulent structure of the…",
+      "source_name": "arXiv",
+      "source_url": "http://arxiv.org/abs/2612.41341v1"
+    }
+  ]
+}
