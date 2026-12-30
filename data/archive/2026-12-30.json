@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-30",
+  "updated_at": "2026-12-30T06:06:21Z",
+  "papers": [
+    {
+      "area": "Espacio y planetas",
+      "area_en": "Space and planets",
+      "title_en": "A pair of inflated super-Earths librating near the 5:4 mean motion resonance in the TOI-4647 system",
+      "title_es": "Dos supertierras hinchadas bailan casi en resonancia",
+      "title_original": "A pair of inflated super-Earths librating near the 5:4 mean motion resonance in the TOI-4647 system",
+      "authors": [
+        "Jiaei Tian",
+        "Jiajun Zhu",
+        "Su Wang",
+        "Mu-Tian Wang"
+      ],
+      "published": "2026-12-29",
+      "que_han_descubierto": "Descubren dos supertierras alrededor de la estrella TOI-4647, parecida al Sol. Tardan 8,83 y 11,07 días en dar una vuelta y forman la primera pareja cercana a una resonancia 5:4 vista por TESS.",
+      "como_llegaron_ahi": "Las horas en que cada planeta pasa frente a su estrella se adelantan y retrasan en sentido contrario: se tiran gravitatoriamente y así pudieron pesarlos, unas 2,5 y 4 veces la Tierra.",
+      "para_que_sirve": "Son poco densos para su masa, como si guardaran una envoltura ligera de hidrógeno. Ayudan a entender cómo planetas así nacen lejos y luego se acercan a su estrella.",
+      "que_han_descubierto_en": "Two super-Earths orbit the Sun-like star TOI-4647 in 8.83 and 11.07 days. They form the first planet pair near the 5:4 mean-motion resonance identified by TESS.",
+      "como_llegaron_ahi_en": "Anti-correlated transit timing variations show the planets gravitationally perturbing each other, enabling dynamical mass measurements of about 2.53 and 3.97 Earth masses.",
+      "para_que_sirve_en": "Their low bulk densities suggest primordial hydrogen-dominated envelopes, favouring formation beyond the snow line followed by inward migration.",
+      "source_name": "arXiv",
+      "source_url": "http://arxiv.org/abs/2612.46212v1"
+    },
+    {
+      "area": "Clima y atmósfera",
+      "area_en": "Climate and atmosphere",
+      "title_en": "Monitoring and forecasting Super El Ninos with operator-theoretic techniques",
+      "title_es": "El Super El Niño actual se veía venir desde enero",
+      "title_original": "Monitoring and forecasting Super El Ninos with operator-theoretic techniques",
+      "authors": [
+        "Gary Froyland",
+        "Dimitrios Giannakis",
+        "Benjamin Lintner",
+        "Joanna Slawinska"
+      ],
+      "published": "2026-12-28",
+      "que_han_descubierto": "Estudian los tres El Niño más fuertes en 40 años: 1997-98, 2015-16 y el de 2026-27, aún en desarrollo al escribir el trabajo.",
+      "como_llegaron_ahi": "Con métodos matemáticos que aprenden de datos pasados y solo el historial de temperatura del Pacífico en la zona Niño 3.4, el evento actual ya era predecible en enero de 2026.",
+      "para_que_sirve": "De los tres, el de 2026-27 resulta el más predecible y el de 2015-16 el menos. Entender por qué puede mejorar los avisos de estos episodios extremos.",
+      "que_han_descubierto_en": "The study examines the three strongest El Niño events of the past 40 years: 1997-98, 2015-16 and the still-developing 2026-27 event.",
+      "como_llegaron_ahi_en": "Using data-driven dynamical operator methods and Niño 3.4 sea-surface temperature histories alone, the 2026-27 event was predictable at least as early as January 2026.",
+      "para_que_sirve_en": "Of the three, 2026-27 is the most predictable and 2015-16 the least, which may help improve forecasts of these extreme events.",
+      "source_name": "arXiv",
+      "source_url": "http://arxiv.org/abs/2612.45659v1"
+    },
+    {
+      "area": "Robótica",
+      "area_en": "Robotics",
+      "title_en": "Unlocking reliable dexterous manipulation from real-world online learning through a soft hand",
+      "title_es": "Una mano blanda aprende a agarrar sin fallar",
+      "title_original": "Unlocking reliable dexterous manipulation from real-world online learning through a soft hand",
+      "authors": [
+        "Longyan Wu",
+        "Jieji Ren",
+        "Jun Jiang",
+        "Chenghang Jiang"
+      ],
+      "published": "2026-12-29",
+      "que_han_descubierto": "Presentan SoftSkill, una mano robótica blanda que se adapta a formas y contactos distintos, inspirada en cómo se coordinan los dedos humanos.",
+      "como_llegaron_ahi": "Aprende primero de demostraciones y luego afina los contactos clave practicando en el mundo real. Necesitó un 72 % menos de demostraciones de agarre que controlar dedo a dedo.",
+      "para_que_sirve": "Tras adaptarse agarró bien 30 de 30 veces en su entorno y 180 de 180 en seis entornos nuevos; también pasó páginas y enjuagó ingredientes con agua.",
+      "que_han_descubierto_en": "SoftSkill is a soft robotic hand that adapts to diverse geometries and contact conditions, inspired by the joint synergies and soft-tissue compliance of the human hand.",
+      "como_llegaron_ahi_en": "A policy learned from demonstrations guides execution, while stage-specific reinforcement learning refines critical contact motions. Primitive-based control needed 72% fewer grasping demonstrations.",
+      "para_que_sirve_en": "After online adaptation it grasped successfully 30/30 times in the original environment and 180/180 in six new ones, and also turned pages and rinsed ingredients.",
+      "source_name": "arXiv",
+      "source_url": "http://arxiv.org/abs/2612.47051v1"
+    }
+  ]
+}

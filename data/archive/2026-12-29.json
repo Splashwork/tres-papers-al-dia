@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T06:37:41Z",
+  "papers": [
+    {
+      "area": "Señales y sonido",
+      "area_en": "Signals and sound",
+      "title_en": "Clinically Motivated Frequency Constraints Improve Transformer-Based EEG Classification of Dementia",
+      "title_es": "Filtrar las ondas del cerebro ayuda a detectar la demencia",
+      "title_original": "Clinically Motivated Frequency Constraints Improve Transformer-Based EEG Classification of Dementia",
+      "authors": [
+        "Bryce Ma",
+        "Taida Li"
+      ],
+      "published": "2026-12-23",
+      "que_han_descubierto": "Los modelos que buscan demencia en un electroencefalograma suelen mirar toda la señal, también frecuencias que quizá no aportan nada.",
+      "como_llegaron_ahi": "Probaron dejar solo las ondas de 1 a 13 hercios, las bandas delta, theta y alfa ya relacionadas con la demencia, antes de pasar la señal al modelo.",
+      "para_que_sirve": "Ese filtro sencillo mejoró mucho el acierto: la puntuación F1 por persona subió un 9,6 %. Menos ruido, mejor detección.",
+      "que_han_descubierto_en": "Deep learning models for dementia detection using electroencephalography (EEG) typically rely on broadband signals, including frequency components that may be irrelevant to dementia detection.",
+      "como_llegaron_ahi_en": "We hypothesized that restricting the input signal to certain frequency bands which have been established to link to dementia would improve the model's performance.",
+      "para_que_sirve_en": "We discovered that a simple preprocessing step, applying a 1--13 Hz bandpass filter, substantially improved performance over raw input signals, yielding a 9.6% increase in subject-level macro F1.",
+      "source_name": "arXiv",
+      "source_url": "http://arxiv.org/abs/2612.40004v1"
+    },
+    {
+      "area": "Inteligencia artificial",
+      "area_en": "Artificial intelligence",
+      "title_en": "Safe Automated Research",
+      "title_es": "Investigadores de IA que se vigilan entre ellos",
+      "title_original": "Safe Automated Research",
+      "authors": [
+        "Akbir Khan"
+      ],
+      "published": "2026-12-23",
+      "que_han_descubierto": "Si una IA investiga durante miles de horas, hace falta que siga haciendo lo que se le pidió y no se desvíe por el camino.",
+      "como_llegaron_ahi": "Probó tres formas de control: IA más simples que guían a otras más capaces, debates entre IA y una vigilancia que se adapta con el tiempo.",
+      "para_que_sirve": "En los debates, personas sin ser expertas acertaron el 88 % al juzgar conclusiones de expertos; la vigilancia redujo lo dañino un 80 %.",
+      "que_han_descubierto_en": "As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research.",
+      "como_llegaron_ahi_en": "Through three complementary multi-agent approaches, we develop practical frameworks for ensuring automated researchers remain aligned with their intended purpose.",
+      "para_que_sirve_en": "Debate protocols enable verification of AI-generated research outputs, allowing non-expert judges to achieve 88% accuracy in evaluating expert conclusions.",
+      "source_name": "arXiv",
+      "source_url": "http://arxiv.org/abs/2612.39815v1"
+    },
+    {
+      "area": "Salud y medicina",
+      "area_en": "Health and medicine",
+      "title_en": "NeuRadon: A Three-Stage Neural Operator for Multi-Geometry Sparse-View CT Reconstruction",
+      "title_es": "Un escáner que reconstruye la imagen con menos tomas",
+      "title_original": "NeuRadon: A Three-Stage Neural Operator for Multi-Geometry Sparse-View CT Reconstruction",
+      "authors": [
+        "Hao Wang",
+        "Song Hou",
+        "Zhaoying Bian",
+        "Jianhua Ma"
+      ],
+      "published": "2026-12-24",
+      "que_han_descubierto": "En un TAC con pocas tomas la imagen sale con artefactos, y los métodos actuales pierden información al pasar de las medidas a la imagen.",
+      "como_llegaron_ahi": "NeuRadon aprende también el paso de reconstrucción y se adapta a la geometría de cada escáner, en tres etapas.",
+      "para_que_sirve": "Funcionó en varios tipos de escáner y en uno nunca visto sin reentrenarlo. Podría dar imágenes fiables con menos tomas del escáner.",
+      "que_han_descubierto_en": "A central challenge in sparse-view computed tomography (CT) reconstruction is combining learned artifact reduction with the geometric adaptability of analytic filtered backprojection.",
+      "como_llegaron_ahi_en": "We propose NeuRadon, a three-stage neural operator for two-dimensional parallel-beam CT that extends operator learning directly to the backprojection step.",
+      "para_que_sirve_en": "Jointly trained with a single set of weights, NeuRadon outperforms filtered backprojection and generalizes directly to an unseen scanning geometry without fine-tuning.",
+      "source_name": "arXiv",
+      "source_url": "http://arxiv.org/abs/2612.40511v1"
+    }
+  ]
+}
