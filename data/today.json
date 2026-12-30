@@ -1,64 +1,72 @@
 {
-  "date": "2026-12-28",
-  "updated_at": "2026-12-28T05:00:00Z",
+  "date": "2026-12-30",
+  "updated_at": "2026-12-30T06:06:21Z",
   "papers": [
     {
-      "area": "Moléculas de la vida",
-      "area_en": "Molecules of life",
-      "title_en": "Post-hoc detection of AI-generated proteins from sequence alone",
-      "title_es": "Detectar proteínas creadas por IA solo con su secuencia",
-      "title_original": "Post-hoc detection of AI-generated proteins from sequence alone",
+      "area": "Espacio y planetas",
+      "area_en": "Space and planets",
+      "title_en": "A pair of inflated super-Earths librating near the 5:4 mean motion resonance in the TOI-4647 system",
+      "title_es": "Dos supertierras hinchadas bailan casi en resonancia",
+      "title_original": "A pair of inflated super-Earths librating near the 5:4 mean motion resonance in the TOI-4647 system",
       "authors": [
-        "Jonathan R. Ouyang"
+        "Jiaei Tian",
+        "Jiajun Zhu",
+        "Su Wang",
+        "Mu-Tian Wang"
       ],
-      "published": "2026-12-23",
-      "que_han_descubierto": "La IA ya diseña proteínas nuevas y eso está revolucionando la biología, pero también hace falta saber si una proteína es natural o artificial.",
-      "como_llegaron_ahi": "Presentan ALIBI, un modelo que detecta proteínas generadas por IA mirando solo su secuencia, sin marcas del creador.",
-      "para_que_sirve": "Sirve como control de origen aunque quien la diseñó no coopere, algo que las marcas de agua no consiguen.",
-      "que_han_descubierto_en": "Artificial intelligence tools for de novo protein design are revolutionizing biology.",
-      "como_llegaron_ahi_en": "Therefore, we present ALIBI, a post-hoc screening ensemble model which detects AI-generated proteins from sequence alone.",
-      "para_que_sirve_en": "Statistical watermarking, the main approach to provenance, requires cooperation during development of the generator model and is ineffective against the widespread open source ecosystem of design tools.",
+      "published": "2026-12-29",
+      "que_han_descubierto": "Descubren dos supertierras alrededor de la estrella TOI-4647, parecida al Sol. Tardan 8,83 y 11,07 días en dar una vuelta y forman la primera pareja cercana a una resonancia 5:4 vista por TESS.",
+      "como_llegaron_ahi": "Las horas en que cada planeta pasa frente a su estrella se adelantan y retrasan en sentido contrario: se tiran gravitatoriamente y así pudieron pesarlos, unas 2,5 y 4 veces la Tierra.",
+      "para_que_sirve": "Son poco densos para su masa, como si guardaran una envoltura ligera de hidrógeno. Ayudan a entender cómo planetas así nacen lejos y luego se acercan a su estrella.",
+      "que_han_descubierto_en": "Two super-Earths orbit the Sun-like star TOI-4647 in 8.83 and 11.07 days. They form the first planet pair near the 5:4 mean-motion resonance identified by TESS.",
+      "como_llegaron_ahi_en": "Anti-correlated transit timing variations show the planets gravitationally perturbing each other, enabling dynamical mass measurements of about 2.53 and 3.97 Earth masses.",
+      "para_que_sirve_en": "Their low bulk densities suggest primordial hydrogen-dominated envelopes, favouring formation beyond the snow line followed by inward migration.",
       "source_name": "arXiv",
-      "source_url": "http://arxiv.org/abs/2612.38435v1"
+      "source_url": "http://arxiv.org/abs/2612.46212v1"
     },
     {
       "area": "Clima y atmósfera",
       "area_en": "Climate and atmosphere",
-      "title_en": "Identifying Tropical Cyclone Track Equations for the North Indian Ocean from Meteosat-7 Imagery and SINDy",
-      "title_es": "Predecir la ruta de un ciclón con una ecuación pequeña",
-      "title_original": "Identifying Tropical Cyclone Track Equations for the North Indian Ocean from Meteosat-7 Imagery and SINDy",
+      "title_en": "Monitoring and forecasting Super El Ninos with operator-theoretic techniques",
+      "title_es": "El Super El Niño actual se veía venir desde enero",
+      "title_original": "Monitoring and forecasting Super El Ninos with operator-theoretic techniques",
       "authors": [
-        "Naimish Mani B",
-        "Kappagantula Ram Narayan"
+        "Gary Froyland",
+        "Dimitrios Giannakis",
+        "Benjamin Lintner",
+        "Joanna Slawinska"
       ],
-      "published": "2026-12-24",
-      "que_han_descubierto": "Los ciclones del norte del océano Índico tocan costas muy pobladas, así que acertar su ruta importa mucho.",
-      "como_llegaron_ahi": "Probaron si una ecuación pequeña predice la ruta 24 horas antes usando solo imágenes de satélite y el historial del ciclón.",
-      "para_que_sirve": "También avisan de un engaño: centrar los datos en la posición futura baja el error hasta 21 km, pero eso es mirar el futuro.",
-      "que_han_descubierto_en": "Tropical cyclones in the North Indian Ocean (NIO) often make landfall on densely populated coasts, and so predicting their tracks accurately is of great importance.",
-      "como_llegaron_ahi_en": "In this work, we study if a small equation can predict the track of a cyclone 24 h ahead, using only geostationary satellite imagery and best-track history.",
-      "para_que_sirve_en": "We also find that centring the rings on the future best-track position lowers the error of the 3 h models by up to 21 km, which is a look-ahead bias.",
+      "published": "2026-12-28",
+      "que_han_descubierto": "Estudian los tres El Niño más fuertes en 40 años: 1997-98, 2015-16 y el de 2026-27, aún en desarrollo al escribir el trabajo.",
+      "como_llegaron_ahi": "Con métodos matemáticos que aprenden de datos pasados y solo el historial de temperatura del Pacífico en la zona Niño 3.4, el evento actual ya era predecible en enero de 2026.",
+      "para_que_sirve": "De los tres, el de 2026-27 resulta el más predecible y el de 2015-16 el menos. Entender por qué puede mejorar los avisos de estos episodios extremos.",
+      "que_han_descubierto_en": "The study examines the three strongest El Niño events of the past 40 years: 1997-98, 2015-16 and the still-developing 2026-27 event.",
+      "como_llegaron_ahi_en": "Using data-driven dynamical operator methods and Niño 3.4 sea-surface temperature histories alone, the 2026-27 event was predictable at least as early as January 2026.",
+      "para_que_sirve_en": "Of the three, 2026-27 is the most predictable and 2015-16 the least, which may help improve forecasts of these extreme events.",
       "source_name": "arXiv",
-      "source_url": "http://arxiv.org/abs/2612.40624v1"
+      "source_url": "http://arxiv.org/abs/2612.45659v1"
     },
     {
-      "area": "Galaxias",
-      "area_en": "Galaxies",
-      "title_en": "Spatial Resolution and Beam Dilution Effects on the Hi Linewidth-Size Relation",
-      "title_es": "El telescopio borroso engaña al medir el gas de las galaxias",
-      "title_original": "Spatial Resolution and Beam Dilution Effects on the Hi Linewidth-Size Relation",
+      "area": "Robótica",
+      "area_en": "Robotics",
+      "title_en": "Unlocking reliable dexterous manipulation from real-world online learning through a soft hand",
+      "title_es": "Una mano blanda aprende a agarrar sin fallar",
+      "title_original": "Unlocking reliable dexterous manipulation from real-world online learning through a soft hand",
       "authors": [
-        "Atanu Koley"
+        "Longyan Wu",
+        "Jieji Ren",
+        "Jun Jiang",
+        "Chenghang Jiang"
       ],
-      "published": "2026-12-24",
-      "que_han_descubierto": "La línea de 21 cm del hidrógeno revela cómo es el gas entre las estrellas, en nuestra galaxia y en otras.",
-      "como_llegaron_ahi": "Si el telescopio ve borroso, mezcla gas de zonas distintas y las medidas de cada nube salen sesgadas.",
-      "para_que_sirve": "Telescopios futuros como SKA verán más fino y darán medidas más fiables del gas y su turbulencia.",
-      "que_han_descubierto_en": "The neutral hydrogen (H I) 21-cm line is a powerful tracer of the physical properties of the neutral interstellar medium (ISM) in both the Milky Way and external galaxies.",
-      "como_llegaron_ahi_en": "However, differences in angular resolution between emission and absorption observations can introduce beam-dilution effects, potentially biasing the derived properties of individual gas components.",
-      "para_que_sirve_en": "Future observations with the Square Kilometre Array (SKA) or next-generation Very Large Array (ngVLA) may help overcome this limitation and provide more reliable measurements of the physical properties and turbulent structure of the…",
+      "published": "2026-12-29",
+      "que_han_descubierto": "Presentan SoftSkill, una mano robótica blanda que se adapta a formas y contactos distintos, inspirada en cómo se coordinan los dedos humanos.",
+      "como_llegaron_ahi": "Aprende primero de demostraciones y luego afina los contactos clave practicando en el mundo real. Necesitó un 72 % menos de demostraciones de agarre que controlar dedo a dedo.",
+      "para_que_sirve": "Tras adaptarse agarró bien 30 de 30 veces en su entorno y 180 de 180 en seis entornos nuevos; también pasó páginas y enjuagó ingredientes con agua.",
+      "que_han_descubierto_en": "SoftSkill is a soft robotic hand that adapts to diverse geometries and contact conditions, inspired by the joint synergies and soft-tissue compliance of the human hand.",
+      "como_llegaron_ahi_en": "A policy learned from demonstrations guides execution, while stage-specific reinforcement learning refines critical contact motions. Primitive-based control needed 72% fewer grasping demonstrations.",
+      "para_que_sirve_en": "After online adaptation it grasped successfully 30/30 times in the original environment and 180/180 in six new ones, and also turned pages and rinsed ingredients.",
       "source_name": "arXiv",
-      "source_url": "http://arxiv.org/abs/2612.41341v1"
+      "source_url": "http://arxiv.org/abs/2612.47051v1"
     }
   ]
 }
