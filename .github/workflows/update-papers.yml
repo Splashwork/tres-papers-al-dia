@@ -6,10 +6,11 @@ on:
     # reintentos: GitHub a veces retrasa o se salta un cron programado
     # (el 2026-12-21 corrió 9 horas tarde y el 2026-12-22 no corrió).
     # GitHub usa UTC: en invierno (CET) 05:00 Madrid = 04:00 UTC y en
-    # verano (CEST) = 03:00 UTC. La guarda de abajo deja correr solo
-    # los intentos que caigan entre las 05:00 y las 06:59 en Madrid, y
-    # scripts/update_papers.py no regenera si hoy ya está publicado,
-    # así que los reintentos no duplican papers ni newsletter.
+    # verano (CEST) = 03:00 UTC. GitHub retrasa los cron muchas
+    # horas (visto 13:58 y 14:46), así que la guarda acepta intentos
+    # entre las 04:00 y las 23:59 en Madrid. update_papers.py no
+    # regenera si hoy ya está publicado, así que aceptar retrasos
+    # no duplica papers ni newsletter.
     - cron: "0 3 * * *"
     - cron: "23 3 * * *"
     - cron: "47 3 * * *"
@@ -26,16 +27,16 @@ jobs:
   actualizar:
     runs-on: ubuntu-latest
     steps:
-      - name: Guarda de hora peninsular (05:00-06:59 en Madrid)
+      - name: Guarda de hora peninsular (04:00-23:59 en Madrid)
         run: |
           HORA=$(TZ=Europe/Madrid date +%H)
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             echo "RUN=true" >> "$GITHUB_ENV"
-          elif [ "$HORA" = "05" ] || [ "$HORA" = "06" ]; then
+          elif [ "$HORA" -ge 4 ] && [ "$HORA" -le 23 ]; then
             echo "RUN=true" >> "$GITHUB_ENV"
           else
             echo "RUN=false" >> "$GITHUB_ENV"
-            echo "Fuera de la ventana 05:00-06:59 en Madrid; este intento se salta."
+            echo "Fuera de la ventana 04:00-23:59 en Madrid; este intento se salta."
           fi
       - uses: actions/checkout@v4
         if: env.RUN == 'true'
@@ -57,11 +58,12 @@ jobs:
         run: TZ=Europe/Madrid python scripts/update_papers.py
       - name: Enviar newsletter (gratuita, sin duplicar)
         if: env.RUN == 'true'
+        continue-on-error: true
         env:
           BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}
         run: python scripts/send_newsletter.py
       - name: Guardar si cambió algo
-        if: env.RUN == 'true'
+        if: always() && env.RUN == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
