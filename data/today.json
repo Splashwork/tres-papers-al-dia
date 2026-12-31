@@ -1,72 +1,66 @@
 {
-  "date": "2026-12-30",
-  "updated_at": "2026-12-30T06:06:21Z",
+  "date": "2026-12-31",
+  "updated_at": "2026-12-31T10:16:51Z",
   "papers": [
     {
-      "area": "Espacio y planetas",
-      "area_en": "Space and planets",
-      "title_en": "A pair of inflated super-Earths librating near the 5:4 mean motion resonance in the TOI-4647 system",
-      "title_es": "Dos supertierras hinchadas bailan casi en resonancia",
-      "title_original": "A pair of inflated super-Earths librating near the 5:4 mean motion resonance in the TOI-4647 system",
+      "area": "Cerebro y vida",
+      "area_en": "Brain and life",
+      "title_en": "In-context calibration enables universal motor decoding across individuals, tasks and species",
+      "title_es": "La calibración en contexto permite la decodificación universal de motores en individuos, tareas y especies",
+      "title_original": "In-context calibration enables universal motor decoding across individuals, tasks and species",
       "authors": [
-        "Jiaei Tian",
-        "Jiajun Zhu",
-        "Su Wang",
-        "Mu-Tian Wang"
+        "Mu Nan",
+        "Changmin Chen",
+        "Chenghan Xie",
+        "Yujie Sun"
       ],
-      "published": "2026-12-29",
-      "que_han_descubierto": "Descubren dos supertierras alrededor de la estrella TOI-4647, parecida al Sol. Tardan 8,83 y 11,07 días en dar una vuelta y forman la primera pareja cercana a una resonancia 5:4 vista por TESS.",
-      "como_llegaron_ahi": "Las horas en que cada planeta pasa frente a su estrella se adelantan y retrasan en sentido contrario: se tiran gravitatoriamente y así pudieron pesarlos, unas 2,5 y 4 veces la Tierra.",
-      "para_que_sirve": "Son poco densos para su masa, como si guardaran una envoltura ligera de hidrógeno. Ayudan a entender cómo planetas así nacen lejos y luego se acercan a su estrella.",
-      "que_han_descubierto_en": "Two super-Earths orbit the Sun-like star TOI-4647 in 8.83 and 11.07 days. They form the first planet pair near the 5:4 mean-motion resonance identified by TESS.",
-      "como_llegaron_ahi_en": "Anti-correlated transit timing variations show the planets gravitationally perturbing each other, enabling dynamical mass measurements of about 2.53 and 3.97 Earth masses.",
-      "para_que_sirve_en": "Their low bulk densities suggest primordial hydrogen-dominated envelopes, favouring formation beyond the snow line followed by inward migration.",
+      "published": "2026-12-30",
+      "que_han_descubierto": "Como resultado, incluso grandes decodificadores de motores preentrenados requieren embeddings de ajuste fino o de nueva unidad cada vez que un sujeto, tarea o sesión cambia.",
+      "como_llegaron_ahi": "Aquí presentamos PANEA, un decodificador de motores que se generaliza en cerebros novedosos a través de especies sin un ajuste fino.",
+      "para_que_sirve": "Mediante la sustitución de la optimización del parámetro por inferencia en contexto, PANEA ofrece un marco sin ajuste de datos y sin ajuste para la decodificación del motor generalizable.",
+      "que_han_descubierto_en": "As a result, even large pretrained motor decoders require fine-tuning or new unit embeddings whenever a subject, task or session changes.",
+      "como_llegaron_ahi_en": "Here we introduce PANEA, a motor decoder that generalizes to novel brains across species without fine-tuning.",
+      "para_que_sirve_en": "By replacing parameter optimization with in-context inference, PANEA offers a data-efficient, fine-tuning-free framework for generalizable motor decoding.",
       "source_name": "arXiv",
-      "source_url": "http://arxiv.org/abs/2612.46212v1"
+      "source_url": "http://arxiv.org/abs/2612.49156v1"
     },
     {
-      "area": "Clima y atmósfera",
-      "area_en": "Climate and atmosphere",
-      "title_en": "Monitoring and forecasting Super El Ninos with operator-theoretic techniques",
-      "title_es": "El Super El Niño actual se veía venir desde enero",
-      "title_original": "Monitoring and forecasting Super El Ninos with operator-theoretic techniques",
+      "area": "Naturaleza y evolución",
+      "area_en": "Nature and evolution",
+      "title_en": "Peak heights of arbitrary infection compartments in SIR-type epidemics",
+      "title_es": "Alturas de pico de compartimentos de infección arbitrarios en epidemias de tipo SIR",
+      "title_original": "Peak heights of arbitrary infection compartments in SIR-type epidemics",
       "authors": [
-        "Gary Froyland",
-        "Dimitrios Giannakis",
-        "Benjamin Lintner",
-        "Joanna Slawinska"
+        "Benjamin F. Maier"
       ],
-      "published": "2026-12-28",
-      "que_han_descubierto": "Estudian los tres El Niño más fuertes en 40 años: 1997-98, 2015-16 y el de 2026-27, aún en desarrollo al escribir el trabajo.",
-      "como_llegaron_ahi": "Con métodos matemáticos que aprenden de datos pasados y solo el historial de temperatura del Pacífico en la zona Niño 3.4, el evento actual ya era predecible en enero de 2026.",
-      "para_que_sirve": "De los tres, el de 2026-27 resulta el más predecible y el de 2015-16 el menos. Entender por qué puede mejorar los avisos de estos episodios extremos.",
-      "que_han_descubierto_en": "The study examines the three strongest El Niño events of the past 40 years: 1997-98, 2015-16 and the still-developing 2026-27 event.",
-      "como_llegaron_ahi_en": "Using data-driven dynamical operator methods and Niño 3.4 sea-surface temperature histories alone, the 2026-27 event was predictable at least as early as January 2026.",
-      "para_que_sirve_en": "Of the three, 2026-27 is the most predictable and 2015-16 the least, which may help improve forecasts of these extreme events.",
+      "published": "2026-12-30",
+      "que_han_descubierto": "La planificación de las capacidades de atención de salud durante una epidemia transitoria requiere predicciones precisas de los picos de compartimentos de individuos infectados, como el número de individuos infecciosos.",
+      "como_llegaron_ahi": "Aquí, utilizamos el hecho de que cualquier dos definiciones de prevalencia están moviendo promedios de la misma curva de incidencia para demostrar que la prevalencia máxima de cualquier compartimento X sigue desde el pico de la prevalencia…",
+      "para_que_sirve": "Nuestros resultados están restringidos a poblaciones de mezcla homogénea.",
+      "que_han_descubierto_en": "Planning health care capacities during a transient epidemic requires accurate predictions of the peaks of compartments of infected individuals, such as the number of infectious, symptomatic, or hospitalized individuals.",
+      "como_llegaron_ahi_en": "Here, we use the fact that any two prevalence definitions are moving averages of the same incidence curve to show that the peak prevalence of any compartment X follows from the peak of the natural prevalence, to leading order.",
+      "para_que_sirve_en": "Our results are restricted to homogeneously mixing populations.",
       "source_name": "arXiv",
-      "source_url": "http://arxiv.org/abs/2612.45659v1"
+      "source_url": "http://arxiv.org/abs/2612.49035v1"
     },
     {
-      "area": "Robótica",
-      "area_en": "Robotics",
-      "title_en": "Unlocking reliable dexterous manipulation from real-world online learning through a soft hand",
-      "title_es": "Una mano blanda aprende a agarrar sin fallar",
-      "title_original": "Unlocking reliable dexterous manipulation from real-world online learning through a soft hand",
+      "area": "Física de cada día",
+      "area_en": "Everyday physics",
+      "title_en": "A unified theory of modal analysis in fluid flows",
+      "title_es": "Una teoría unificada del análisis modal en flujos de fluidos",
+      "title_original": "A unified theory of modal analysis in fluid flows",
       "authors": [
-        "Longyan Wu",
-        "Jieji Ren",
-        "Jun Jiang",
-        "Chenghang Jiang"
+        "Benedikt Barthel Sorensen"
       ],
-      "published": "2026-12-29",
-      "que_han_descubierto": "Presentan SoftSkill, una mano robótica blanda que se adapta a formas y contactos distintos, inspirada en cómo se coordinan los dedos humanos.",
-      "como_llegaron_ahi": "Aprende primero de demostraciones y luego afina los contactos clave practicando en el mundo real. Necesitó un 72 % menos de demostraciones de agarre que controlar dedo a dedo.",
-      "para_que_sirve": "Tras adaptarse agarró bien 30 de 30 veces en su entorno y 180 de 180 en seis entornos nuevos; también pasó páginas y enjuagó ingredientes con agua.",
-      "que_han_descubierto_en": "SoftSkill is a soft robotic hand that adapts to diverse geometries and contact conditions, inspired by the joint synergies and soft-tissue compliance of the human hand.",
-      "como_llegaron_ahi_en": "A policy learned from demonstrations guides execution, while stage-specific reinforcement learning refines critical contact motions. Primitive-based control needed 72% fewer grasping demonstrations.",
-      "para_que_sirve_en": "After online adaptation it grasped successfully 30/30 times in the original environment and 180/180 in six new ones, and also turned pages and rinsed ingredients.",
+      "published": "2026-12-30",
+      "que_han_descubierto": "Presentamos una teoría unificada de análisis modal impulsado por ecuaciones para sistemas dinámicos.",
+      "como_llegaron_ahi": "En el caso anterior mostramos que los modos canónicos corresponden a la formulación del dominio del tiempo de los modos resueltos.",
+      "para_que_sirve": "Dado que nuestro sistema de ecuaciones de Hamilton es el primer orden a tiempo, pueden integrarse a tiempo y no requieren formar grandes operadores de tiempo espacial.",
+      "que_han_descubierto_en": "We introduce a unified theory of equations-driven modal analysis for dynamical systems.",
+      "como_llegaron_ahi_en": "In the former case we show that canonical modes correspond to the time domain formulation of resolvent modes.",
+      "para_que_sirve_en": "Since our system of Hamilton's equations is first order in time, they may be integrated in time and do not require forming any large space-time operators.",
       "source_name": "arXiv",
-      "source_url": "http://arxiv.org/abs/2612.47051v1"
+      "source_url": "http://arxiv.org/abs/2612.48785v1"
     }
   ]
 }

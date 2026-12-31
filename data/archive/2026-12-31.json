@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-31",
+  "updated_at": "2026-12-31T10:16:51Z",
+  "papers": [
+    {
+      "area": "Cerebro y vida",
+      "area_en": "Brain and life",
+      "title_en": "In-context calibration enables universal motor decoding across individuals, tasks and species",
+      "title_es": "La calibración en contexto permite la decodificación universal de motores en individuos, tareas y especies",
+      "title_original": "In-context calibration enables universal motor decoding across individuals, tasks and species",
+      "authors": [
+        "Mu Nan",
+        "Changmin Chen",
+        "Chenghan Xie",
+        "Yujie Sun"
+      ],
+      "published": "2026-12-30",
+      "que_han_descubierto": "Como resultado, incluso grandes decodificadores de motores preentrenados requieren embeddings de ajuste fino o de nueva unidad cada vez que un sujeto, tarea o sesión cambia.",
+      "como_llegaron_ahi": "Aquí presentamos PANEA, un decodificador de motores que se generaliza en cerebros novedosos a través de especies sin un ajuste fino.",
+      "para_que_sirve": "Mediante la sustitución de la optimización del parámetro por inferencia en contexto, PANEA ofrece un marco sin ajuste de datos y sin ajuste para la decodificación del motor generalizable.",
+      "que_han_descubierto_en": "As a result, even large pretrained motor decoders require fine-tuning or new unit embeddings whenever a subject, task or session changes.",
+      "como_llegaron_ahi_en": "Here we introduce PANEA, a motor decoder that generalizes to novel brains across species without fine-tuning.",
+      "para_que_sirve_en": "By replacing parameter optimization with in-context inference, PANEA offers a data-efficient, fine-tuning-free framework for generalizable motor decoding.",
+      "source_name": "arXiv",
+      "source_url": "http://arxiv.org/abs/2612.49156v1"
+    },
+    {
+      "area": "Naturaleza y evolución",
+      "area_en": "Nature and evolution",
+      "title_en": "Peak heights of arbitrary infection compartments in SIR-type epidemics",
+      "title_es": "Alturas de pico de compartimentos de infección arbitrarios en epidemias de tipo SIR",
+      "title_original": "Peak heights of arbitrary infection compartments in SIR-type epidemics",
+      "authors": [
+        "Benjamin F. Maier"
+      ],
+      "published": "2026-12-30",
+      "que_han_descubierto": "La planificación de las capacidades de atención de salud durante una epidemia transitoria requiere predicciones precisas de los picos de compartimentos de individuos infectados, como el número de individuos infecciosos.",
+      "como_llegaron_ahi": "Aquí, utilizamos el hecho de que cualquier dos definiciones de prevalencia están moviendo promedios de la misma curva de incidencia para demostrar que la prevalencia máxima de cualquier compartimento X sigue desde el pico de la prevalencia…",
+      "para_que_sirve": "Nuestros resultados están restringidos a poblaciones de mezcla homogénea.",
+      "que_han_descubierto_en": "Planning health care capacities during a transient epidemic requires accurate predictions of the peaks of compartments of infected individuals, such as the number of infectious, symptomatic, or hospitalized individuals.",
+      "como_llegaron_ahi_en": "Here, we use the fact that any two prevalence definitions are moving averages of the same incidence curve to show that the peak prevalence of any compartment X follows from the peak of the natural prevalence, to leading order.",
+      "para_que_sirve_en": "Our results are restricted to homogeneously mixing populations.",
+      "source_name": "arXiv",
+      "source_url": "http://arxiv.org/abs/2612.49035v1"
+    },
+    {
+      "area": "Física de cada día",
+      "area_en": "Everyday physics",
+      "title_en": "A unified theory of modal analysis in fluid flows",
+      "title_es": "Una teoría unificada del análisis modal en flujos de fluidos",
+      "title_original": "A unified theory of modal analysis in fluid flows",
+      "authors": [
+        "Benedikt Barthel Sorensen"
+      ],
+      "published": "2026-12-30",
+      "que_han_descubierto": "Presentamos una teoría unificada de análisis modal impulsado por ecuaciones para sistemas dinámicos.",
+      "como_llegaron_ahi": "En el caso anterior mostramos que los modos canónicos corresponden a la formulación del dominio del tiempo de los modos resueltos.",
+      "para_que_sirve": "Dado que nuestro sistema de ecuaciones de Hamilton es el primer orden a tiempo, pueden integrarse a tiempo y no requieren formar grandes operadores de tiempo espacial.",
+      "que_han_descubierto_en": "We introduce a unified theory of equations-driven modal analysis for dynamical systems.",
+      "como_llegaron_ahi_en": "In the former case we show that canonical modes correspond to the time domain formulation of resolvent modes.",
+      "para_que_sirve_en": "Since our system of Hamilton's equations is first order in time, they may be integrated in time and do not require forming any large space-time operators.",
+      "source_name": "arXiv",
+      "source_url": "http://arxiv.org/abs/2612.48785v1"
+    }
+  ]
+}
