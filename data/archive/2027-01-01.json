@@ -1,0 +1,70 @@
+{
+  "date": "2027-01-01",
+  "updated_at": "2027-01-01T08:26:48Z",
+  "papers": [
+    {
+      "area": "Espacio y planetas",
+      "area_en": "Space and planets",
+      "title_en": "JWST/MIRI constraints on the nucleus of interstellar comet 3I/ATLAS and the interstellar object size distribution",
+      "title_es": "El cometa interestelar 3I/ATLAS mide unos 2,2 km",
+      "title_original": "JWST/MIRI constraints on the nucleus of interstellar comet 3I/ATLAS and the interstellar object size distribution",
+      "authors": [
+        "Bryce T. Bolin",
+        "Marco Delbo"
+      ],
+      "published": "2026-12-30",
+      "que_han_descubierto": "Con imágenes infrarrojas del telescopio James Webb, el núcleo sólido del cometa interestelar 3I/ATLAS resulta medir unos 2,2 km y reflejar solo cerca del 5 % de la luz que recibe.",
+      "como_llegaron_ahi": "Separaron el brillo del núcleo de la coma de polvo que lo rodea y convirtieron su calor infrarrojo en tamaño con un modelo térmico; según los supuestos, el diámetro queda entre 1,78 y 3,20 km.",
+      "para_que_sirve": "Con los tres objetos interestelares conocidos, de 0,2, 0,8 y 2,2 km, estiman cuántos hay de cada tamaño cerca del Sol: los grandes serían mucho más raros que los pequeños.",
+      "que_han_descubierto_en": "Using infrared images from the James Webb telescope, the solid nucleus of interstellar comet 3I/ATLAS turns out to be about 2.2 km across and to reflect only about 5% of the light it receives.",
+      "como_llegaron_ahi_en": "They separated the nucleus glow from the surrounding dust coma and turned its infrared heat into a size with a thermal model; depending on assumptions, the diameter lies between 1.78 and 3.20 km.",
+      "para_que_sirve_en": "With the three known interstellar objects, at 0.2, 0.8 and 2.2 km, they estimate how many of each size lurk near the Sun: big ones would be far rarer than small ones.",
+      "source_name": "arXiv",
+      "source_url": "http://arxiv.org/abs/2612.48202v1"
+    },
+    {
+      "area": "Cerebro y vida",
+      "area_en": "Brain and life",
+      "title_en": "Discrimination-guided experiments reveal hidden differences among competing models of human visual cortex",
+      "title_es": "Las imágenes «polémicas» desenmascaran a las IA que imitan la vista",
+      "title_original": "Discrimination-guided experiments reveal hidden differences among competing models of human visual cortex",
+      "authors": [
+        "Johannes Roth",
+        "Josefine Zerbe",
+        "Heiko H. Schütt",
+        "Colin Conwell"
+      ],
+      "published": "2026-12-30",
+      "que_han_descubierto": "Muchas redes neuronales parecían predecir igual de bien cómo responde la corteza visual humana, pero con imágenes elegidas para que discrepen se ven diferencias grandes entre ellas.",
+      "como_llegaron_ahi": "Buscaron entre millones de fotos naturales las que más separan las predicciones de 21 modelos y midieron el cerebro con resonancia magnética de campo ultraalto mientras se veían.",
+      "para_que_sirve": "Con esas imágenes polémicas, ningún modelo explica bien toda la respuesta cerebral: queda estructura fiable sin explicar, y eso marca dónde mejorar las teorías de la visión.",
+      "que_han_descubierto_en": "Many neural networks seemed to predict human visual cortex responses equally well, but images chosen to make them disagree reveal large differences between them.",
+      "como_llegaron_ahi_en": "They searched millions of natural photographs for the ones that most separate 21 models' predictions, then measured the brain with ultrahigh-field MRI while people viewed them.",
+      "para_que_sirve_en": "On those controversial images, no model explains the full brain response well: reliable structure remains unexplained, showing where theories of vision need to improve.",
+      "source_name": "arXiv",
+      "source_url": "http://arxiv.org/abs/2612.48753v1"
+    },
+    {
+      "area": "Moléculas de la vida",
+      "area_en": "Molecules of life",
+      "title_en": "Beyond AI structure prediction: Resolving ambiguity with an adaptive Bayesian loop of NMR experiments",
+      "title_es": "Cuando la IA duda entre moléculas, que pregunte al laboratorio",
+      "title_original": "Beyond AI structure prediction: Resolving ambiguity with an adaptive Bayesian loop of NMR experiments",
+      "authors": [
+        "Florin Teleanu",
+        "Kushal Seetharam",
+        "Haribabu Arthanari",
+        "Alexej Jerschow"
+      ],
+      "published": "2026-12-30",
+      "que_han_descubierto": "Una IA puede proponer varias moléculas que encajan igual en un espectro de resonancia magnética; este método elige el experimento corto que mejor las distingue.",
+      "como_llegaron_ahi": "Simula qué mostraría cada experimento posible, hace el más informativo por tiempo y actualiza las probabilidades hasta que una estructura supera el 99 %, en minutos en las pruebas simuladas.",
+      "para_que_sirve": "Acertó la estructura correcta en el 80–98 % de los casos simulados según el ruido, y cada decisión queda atada a una señal concreta del espectro, comprobable por una persona.",
+      "que_han_descubierto_en": "An AI can propose several molecules that fit the same NMR spectrum equally well; this method picks the short experiment that best tells them apart.",
+      "como_llegaron_ahi_en": "It simulates what each possible experiment would show, runs the most informative one per unit time and updates the probabilities until one structure passes 99%, within minutes in simulated tests.",
+      "para_que_sirve_en": "It found the correct structure in 80–98% of simulated cases depending on noise, and every decision traces to a specific spectral signal a person can check.",
+      "source_name": "arXiv",
+      "source_url": "http://arxiv.org/abs/2612.48764v1"
+    }
+  ]
+}
