@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>Ciencia en tres</title><link>https://cienciaentres.github.io/tres-papers-al-dia/</link><description>Tres papers al día en español llano</description>
-<item><title>La calibración en contexto permite la decodificación universal de motores en individuos, tareas y especies</title><link></link><description></description><guid></guid></item>
-<item><title>Alturas de pico de compartimentos de infección arbitrarios en epidemias de tipo SIR</title><link></link><description></description><guid></guid></item>
-<item><title>Una teoría unificada del análisis modal en flujos de fluidos</title><link></link><description></description><guid></guid></item>
+<item><title>El cometa interestelar 3I/ATLAS mide unos 2,2 km</title><link>http://arxiv.org/abs/2612.48202v1</link><description>Con imágenes infrarrojas del telescopio James Webb, el núcleo sólido del cometa interestelar 3I/ATLAS resulta medir unos 2,2 km y reflejar solo cerca del 5 % de la luz que recibe.</description><guid>http://arxiv.org/abs/2612.48202v1</guid></item>
+<item><title>Las imágenes «polémicas» desenmascaran a las IA que imitan la vista</title><link>http://arxiv.org/abs/2612.48753v1</link><description>Muchas redes neuronales parecían predecir igual de bien cómo responde la corteza visual humana, pero con imágenes elegidas para que discrepen se ven diferencias grandes entre ellas.</description><guid>http://arxiv.org/abs/2612.48753v1</guid></item>
+<item><title>Cuando la IA duda entre moléculas, que pregunte al laboratorio</title><link>http://arxiv.org/abs/2612.48764v1</link><description>Una IA puede proponer varias moléculas que encajan igual en un espectro de resonancia magnética; este método elige el experimento corto que mejor las distingue.</description><guid>http://arxiv.org/abs/2612.48764v1</guid></item>
 </channel></rss>
