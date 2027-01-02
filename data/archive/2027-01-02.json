@@ -1,0 +1,66 @@
+{
+  "date": "2027-01-02",
+  "updated_at": "2027-01-02T05:31:03Z",
+  "papers": [
+    {
+      "area": "Inteligencia artificial",
+      "area_en": "Artificial intelligence",
+      "title_en": "Superhuman AI for real-world multiplayer poker",
+      "title_es": "Una IA gana al póker a los profesionales aunque cambien las reglas",
+      "title_original": "Superhuman AI for real-world multiplayer poker",
+      "authors": [
+        "Boning Li",
+        "Longbo Huang"
+      ],
+      "published": "2026-12-31",
+      "que_han_descubierto": "AlphaBelief es la primera IA que vence a profesionales de primer nivel en póker multijugador cuando cambian las fichas y las reglas, no solo en una mesa fija.",
+      "como_llegaron_ahi": "Un solo modelo aprendió jugando contra sí mismo en un servidor, sin partidas humanas, y calcula cada decisión en tiempo real en la mesa.",
+      "para_que_sirve": "En 12.000 manos y tres variantes, dos profesionales del top 100 perdieron unos 97 milésimas de ciega grande por mano ante cinco copias de la IA.",
+      "que_han_descubierto_en": "AlphaBelief is the first AI to beat top professionals at multiplayer poker when stacks and rules keep changing, not just at one fixed table.",
+      "como_llegaron_ahi_en": "A single model learned by self-play on one server, with no human game data, and computes every decision in real time at the table.",
+      "para_que_sirve_en": "Over 12,000 hands across three rule variants, two top-100 professionals lost an estimated 97 milli-big-blinds per hand against five copies of the AI.",
+      "source_name": "arXiv",
+      "source_url": "http://arxiv.org/abs/2612.50198v1"
+    },
+    {
+      "area": "Salud y medicina",
+      "area_en": "Health and medicine",
+      "title_en": "Transcranial Ultrasound Focus Localization Using the Parametric Array Effect",
+      "title_es": "Localizar el ultrasonido cerebral sin resonancia, escuchando su eco",
+      "title_original": "Transcranial Ultrasound Focus Localization Using the Parametric Array Effect",
+      "authors": [
+        "Pradosh Pritam Dash",
+        "Scott Schoen Jr.",
+        "Costas D. Arvanitis"
+      ],
+      "published": "2026-12-31",
+      "que_han_descubierto": "El ultrasonido focalizado que trata el cerebro a través del cráneo necesita saber dónde apunta, y hoy eso depende de la resonancia magnética.",
+      "como_llegaron_ahi": "Con dos frecuencias cercanas a 1 MHz se genera una onda de 100 kHz que cruza el cráneo y se registra fuera de la cabeza; su inclinación delata el desplazamiento del foco.",
+      "para_que_sirve": "En simulaciones con un cráneo humano, el método recuperó la posición lateral del foco con error de 0,15 mm, incluso con modelos del cráneo equivocados a propósito.",
+      "que_han_descubierto_en": "Focused ultrasound that treats the brain through the skull must know exactly where it points, and today that check still relies largely on MRI.",
+      "como_llegaron_ahi_en": "Two nearby frequencies near 1 MHz generate a 100 kHz wave that crosses the skull and can be recorded outside the head; its tilt reveals how the focus is displaced.",
+      "para_que_sirve_en": "In simulations through a human skull model, the method recovered the lateral focus position to within 0.15 mm, even with deliberately wrong skull models.",
+      "source_name": "arXiv",
+      "source_url": "http://arxiv.org/abs/2612.49962v1"
+    },
+    {
+      "area": "Galaxias",
+      "area_en": "Galaxies",
+      "title_en": "Not the Black Hole: Gaia Resolves a Flare in an Active Galaxy into a Likely Supernova beside the Nucleus",
+      "title_es": "No era el agujero negro: era una supernova junto al núcleo",
+      "title_original": "Not the Black Hole: Gaia Resolves a Flare in an Active Galaxy into a Likely Supernova beside the Nucleus",
+      "authors": [
+        "Alexander Plavin"
+      ],
+      "published": "2026-12-31",
+      "que_han_descubierto": "Un destello de 2019 en la galaxia NGC 2110 se atribuyó a su núcleo activo, pero Gaia muestra que la luz venía de una fuente separada, a 110 pársecs del agujero negro.",
+      "como_llegaron_ahi": "Las observaciones individuales de Gaia, que escaneó el cielo diez años resolviendo 0,1 segundos de arco, separan la fuente del núcleo: brilló más que él y se apagó cinco veces en 54 días.",
+      "para_que_sirve": "Su brillo, su caída y sus espectros apuntan a una supernova; el archivo de Gaia puede destapar más supernovas escondidas entre destellos atribuidos a agujeros negros.",
+      "que_han_descubierto_en": "A 2019 flare in the galaxy NGC 2110 was blamed on its active nucleus, but Gaia shows the light came from a separate source, 110 parsecs from the black hole.",
+      "como_llegaron_ahi_en": "Gaia's individual observations, from ten years scanning the sky at 0.1 arcsecond detail, separate the source from the nucleus: it outshone it and faded fivefold in 54 days.",
+      "para_que_sirve_en": "Its brightness, fading and spectra point to a supernova; Gaia's archive can uncover more supernovae hiding among flares ascribed to black holes.",
+      "source_name": "arXiv",
+      "source_url": "http://arxiv.org/abs/2612.51160v1"
+    }
+  ]
+}
