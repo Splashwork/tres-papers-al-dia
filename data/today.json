@@ -1,70 +1,66 @@
 {
-  "date": "2027-01-01",
-  "updated_at": "2027-01-01T08:26:48Z",
+  "date": "2027-01-02",
+  "updated_at": "2027-01-02T05:31:03Z",
   "papers": [
     {
-      "area": "Espacio y planetas",
-      "area_en": "Space and planets",
-      "title_en": "JWST/MIRI constraints on the nucleus of interstellar comet 3I/ATLAS and the interstellar object size distribution",
-      "title_es": "El cometa interestelar 3I/ATLAS mide unos 2,2 km",
-      "title_original": "JWST/MIRI constraints on the nucleus of interstellar comet 3I/ATLAS and the interstellar object size distribution",
+      "area": "Inteligencia artificial",
+      "area_en": "Artificial intelligence",
+      "title_en": "Superhuman AI for real-world multiplayer poker",
+      "title_es": "Una IA gana al póker a los profesionales aunque cambien las reglas",
+      "title_original": "Superhuman AI for real-world multiplayer poker",
       "authors": [
-        "Bryce T. Bolin",
-        "Marco Delbo"
+        "Boning Li",
+        "Longbo Huang"
       ],
-      "published": "2026-12-30",
-      "que_han_descubierto": "Con imágenes infrarrojas del telescopio James Webb, el núcleo sólido del cometa interestelar 3I/ATLAS resulta medir unos 2,2 km y reflejar solo cerca del 5 % de la luz que recibe.",
-      "como_llegaron_ahi": "Separaron el brillo del núcleo de la coma de polvo que lo rodea y convirtieron su calor infrarrojo en tamaño con un modelo térmico; según los supuestos, el diámetro queda entre 1,78 y 3,20 km.",
-      "para_que_sirve": "Con los tres objetos interestelares conocidos, de 0,2, 0,8 y 2,2 km, estiman cuántos hay de cada tamaño cerca del Sol: los grandes serían mucho más raros que los pequeños.",
-      "que_han_descubierto_en": "Using infrared images from the James Webb telescope, the solid nucleus of interstellar comet 3I/ATLAS turns out to be about 2.2 km across and to reflect only about 5% of the light it receives.",
-      "como_llegaron_ahi_en": "They separated the nucleus glow from the surrounding dust coma and turned its infrared heat into a size with a thermal model; depending on assumptions, the diameter lies between 1.78 and 3.20 km.",
-      "para_que_sirve_en": "With the three known interstellar objects, at 0.2, 0.8 and 2.2 km, they estimate how many of each size lurk near the Sun: big ones would be far rarer than small ones.",
+      "published": "2026-12-31",
+      "que_han_descubierto": "AlphaBelief es la primera IA que vence a profesionales de primer nivel en póker multijugador cuando cambian las fichas y las reglas, no solo en una mesa fija.",
+      "como_llegaron_ahi": "Un solo modelo aprendió jugando contra sí mismo en un servidor, sin partidas humanas, y calcula cada decisión en tiempo real en la mesa.",
+      "para_que_sirve": "En 12.000 manos y tres variantes, dos profesionales del top 100 perdieron unos 97 milésimas de ciega grande por mano ante cinco copias de la IA.",
+      "que_han_descubierto_en": "AlphaBelief is the first AI to beat top professionals at multiplayer poker when stacks and rules keep changing, not just at one fixed table.",
+      "como_llegaron_ahi_en": "A single model learned by self-play on one server, with no human game data, and computes every decision in real time at the table.",
+      "para_que_sirve_en": "Over 12,000 hands across three rule variants, two top-100 professionals lost an estimated 97 milli-big-blinds per hand against five copies of the AI.",
       "source_name": "arXiv",
-      "source_url": "http://arxiv.org/abs/2612.48202v1"
+      "source_url": "http://arxiv.org/abs/2612.50198v1"
     },
     {
-      "area": "Cerebro y vida",
-      "area_en": "Brain and life",
-      "title_en": "Discrimination-guided experiments reveal hidden differences among competing models of human visual cortex",
-      "title_es": "Las imágenes «polémicas» desenmascaran a las IA que imitan la vista",
-      "title_original": "Discrimination-guided experiments reveal hidden differences among competing models of human visual cortex",
+      "area": "Salud y medicina",
+      "area_en": "Health and medicine",
+      "title_en": "Transcranial Ultrasound Focus Localization Using the Parametric Array Effect",
+      "title_es": "Localizar el ultrasonido cerebral sin resonancia, escuchando su eco",
+      "title_original": "Transcranial Ultrasound Focus Localization Using the Parametric Array Effect",
       "authors": [
-        "Johannes Roth",
-        "Josefine Zerbe",
-        "Heiko H. Schütt",
-        "Colin Conwell"
+        "Pradosh Pritam Dash",
+        "Scott Schoen Jr.",
+        "Costas D. Arvanitis"
       ],
-      "published": "2026-12-30",
-      "que_han_descubierto": "Muchas redes neuronales parecían predecir igual de bien cómo responde la corteza visual humana, pero con imágenes elegidas para que discrepen se ven diferencias grandes entre ellas.",
-      "como_llegaron_ahi": "Buscaron entre millones de fotos naturales las que más separan las predicciones de 21 modelos y midieron el cerebro con resonancia magnética de campo ultraalto mientras se veían.",
-      "para_que_sirve": "Con esas imágenes polémicas, ningún modelo explica bien toda la respuesta cerebral: queda estructura fiable sin explicar, y eso marca dónde mejorar las teorías de la visión.",
-      "que_han_descubierto_en": "Many neural networks seemed to predict human visual cortex responses equally well, but images chosen to make them disagree reveal large differences between them.",
-      "como_llegaron_ahi_en": "They searched millions of natural photographs for the ones that most separate 21 models' predictions, then measured the brain with ultrahigh-field MRI while people viewed them.",
-      "para_que_sirve_en": "On those controversial images, no model explains the full brain response well: reliable structure remains unexplained, showing where theories of vision need to improve.",
+      "published": "2026-12-31",
+      "que_han_descubierto": "El ultrasonido focalizado que trata el cerebro a través del cráneo necesita saber dónde apunta, y hoy eso depende de la resonancia magnética.",
+      "como_llegaron_ahi": "Con dos frecuencias cercanas a 1 MHz se genera una onda de 100 kHz que cruza el cráneo y se registra fuera de la cabeza; su inclinación delata el desplazamiento del foco.",
+      "para_que_sirve": "En simulaciones con un cráneo humano, el método recuperó la posición lateral del foco con error de 0,15 mm, incluso con modelos del cráneo equivocados a propósito.",
+      "que_han_descubierto_en": "Focused ultrasound that treats the brain through the skull must know exactly where it points, and today that check still relies largely on MRI.",
+      "como_llegaron_ahi_en": "Two nearby frequencies near 1 MHz generate a 100 kHz wave that crosses the skull and can be recorded outside the head; its tilt reveals how the focus is displaced.",
+      "para_que_sirve_en": "In simulations through a human skull model, the method recovered the lateral focus position to within 0.15 mm, even with deliberately wrong skull models.",
       "source_name": "arXiv",
-      "source_url": "http://arxiv.org/abs/2612.48753v1"
+      "source_url": "http://arxiv.org/abs/2612.49962v1"
     },
     {
-      "area": "Moléculas de la vida",
-      "area_en": "Molecules of life",
-      "title_en": "Beyond AI structure prediction: Resolving ambiguity with an adaptive Bayesian loop of NMR experiments",
-      "title_es": "Cuando la IA duda entre moléculas, que pregunte al laboratorio",
-      "title_original": "Beyond AI structure prediction: Resolving ambiguity with an adaptive Bayesian loop of NMR experiments",
+      "area": "Galaxias",
+      "area_en": "Galaxies",
+      "title_en": "Not the Black Hole: Gaia Resolves a Flare in an Active Galaxy into a Likely Supernova beside the Nucleus",
+      "title_es": "No era el agujero negro: era una supernova junto al núcleo",
+      "title_original": "Not the Black Hole: Gaia Resolves a Flare in an Active Galaxy into a Likely Supernova beside the Nucleus",
       "authors": [
-        "Florin Teleanu",
-        "Kushal Seetharam",
-        "Haribabu Arthanari",
-        "Alexej Jerschow"
+        "Alexander Plavin"
       ],
-      "published": "2026-12-30",
-      "que_han_descubierto": "Una IA puede proponer varias moléculas que encajan igual en un espectro de resonancia magnética; este método elige el experimento corto que mejor las distingue.",
-      "como_llegaron_ahi": "Simula qué mostraría cada experimento posible, hace el más informativo por tiempo y actualiza las probabilidades hasta que una estructura supera el 99 %, en minutos en las pruebas simuladas.",
-      "para_que_sirve": "Acertó la estructura correcta en el 80–98 % de los casos simulados según el ruido, y cada decisión queda atada a una señal concreta del espectro, comprobable por una persona.",
-      "que_han_descubierto_en": "An AI can propose several molecules that fit the same NMR spectrum equally well; this method picks the short experiment that best tells them apart.",
-      "como_llegaron_ahi_en": "It simulates what each possible experiment would show, runs the most informative one per unit time and updates the probabilities until one structure passes 99%, within minutes in simulated tests.",
-      "para_que_sirve_en": "It found the correct structure in 80–98% of simulated cases depending on noise, and every decision traces to a specific spectral signal a person can check.",
+      "published": "2026-12-31",
+      "que_han_descubierto": "Un destello de 2019 en la galaxia NGC 2110 se atribuyó a su núcleo activo, pero Gaia muestra que la luz venía de una fuente separada, a 110 pársecs del agujero negro.",
+      "como_llegaron_ahi": "Las observaciones individuales de Gaia, que escaneó el cielo diez años resolviendo 0,1 segundos de arco, separan la fuente del núcleo: brilló más que él y se apagó cinco veces en 54 días.",
+      "para_que_sirve": "Su brillo, su caída y sus espectros apuntan a una supernova; el archivo de Gaia puede destapar más supernovas escondidas entre destellos atribuidos a agujeros negros.",
+      "que_han_descubierto_en": "A 2019 flare in the galaxy NGC 2110 was blamed on its active nucleus, but Gaia shows the light came from a separate source, 110 parsecs from the black hole.",
+      "como_llegaron_ahi_en": "Gaia's individual observations, from ten years scanning the sky at 0.1 arcsecond detail, separate the source from the nucleus: it outshone it and faded fivefold in 54 days.",
+      "para_que_sirve_en": "Its brightness, fading and spectra point to a supernova; Gaia's archive can uncover more supernovae hiding among flares ascribed to black holes.",
       "source_name": "arXiv",
-      "source_url": "http://arxiv.org/abs/2612.48764v1"
+      "source_url": "http://arxiv.org/abs/2612.51160v1"
     }
   ]
 }
